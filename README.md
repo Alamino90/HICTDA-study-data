@@ -45,24 +45,31 @@ chr4_500kb_compartments_pc1_pc2.csv
 The following files contain processed Hi-C contact matrices and corresponding distance-like matrices used for topological analysis:
 
 2 Mb chr4_hic_contact_matrix.csv
+
 2 Mb chr4_hic_distance_matrix.csv
 
 3 Mb chr4_hic_contact_matrix.csv
+
 3 Mb chr4_hic_distance_matrix.csv
 
 5 Mb chr4_hic_contact_matrix.csv
+
 5 Mb chr4_hic_distance_matrix.csv
 
 10 Mb chr4_hic_contact_matrix.csv
+
 10 Mb chr4_hic_distance_matrix.csv
 
 25 Mb chr4_hic_contact_matrix.csv
+
 25 Mb chr4_hic_distance_matrix.csv
 
 50 Mb chr3_hic_contact_matrix.csv
+
 50 Mb chr3_hic_distance_matrix.csv
 
 50 Mb chr4_hic_contact_matrix.csv
+
 50 Mb chr4_hic_distance_matrix.csv
 
 These files represent the processed Hi-C contact maps and the corresponding distance representations used as inputs for persistent-homology analysis at different genomic scales.
@@ -72,11 +79,17 @@ These files represent the processed Hi-C contact maps and the corresponding dist
 For each analyzed genomic region, the corresponding persistent-homology data are provided as CSV files:
 
 2 Mb chr4_persistent_homology_data.csv
+
 3 Mb chr4_persistent_homology_data.csv
+
 5 Mb chr4_persistent_homology_data.csv
+
 10 Mb chr4_persistent_homology_data.csv
+
 25 Mb chr4_persistent_homology_data.csv
+
 50 Mb chr3_persistent_homology_data.csv
+
 50 Mb chr4_persistent_homology_data.csv
 
 ## Analysis Code
