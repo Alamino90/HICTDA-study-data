@@ -33,8 +33,11 @@ The dataset contains processed Hi-C contact matrices, derived distance matrices,
 The dataset contains the chromosome 4, 500-kb resolution matrices used for analysis:
 
 GM12878_chr4_500kb_KR_HiC.csv
+
 chr4_500kb_observed_matrix.csv
+
 chr4_500kb_corr_matrix.csv
+
 chr4_500kb_compartments_pc1_pc2.csv
 
 **Hi-C Contact and Distance Matrices**
