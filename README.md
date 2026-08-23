@@ -128,4 +128,4 @@ The HICTDA software and associated source code are distributed separately under 
 
 ## Dataset DOI
 
-[Zenodo DOI will be inserted here]
+[https://doi.org/10.5281/zenodo.22063179]
